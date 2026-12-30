@@ -1,0 +1,29 @@
+# Maven build output
+target/
+
+# Local SQLite database and SQLite sidecar files
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# IDE metadata
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+hs_err_pid*
+replay_pid*
+
+# Local environment and credential files
+.env
+.env.*
+!.env.example
+credentials.*
+secrets.*
